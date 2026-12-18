@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DTO",
+    "\\Services",
+    "\\Services\\Auth.Service",
+    "\\Services\\Token.Service"
+  ],
+  "SelectedNode": "\\Services\\Auth.Service\\Auth.Service.cs",
+  "PreviewInSolutionExplorer": false
+}
